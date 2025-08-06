@@ -1,0 +1,14 @@
+/Users/paulodagostin/Tipos/TDE02/bin/Debug/net9.0/TDE02
+/Users/paulodagostin/Tipos/TDE02/bin/Debug/net9.0/TDE02.deps.json
+/Users/paulodagostin/Tipos/TDE02/bin/Debug/net9.0/TDE02.runtimeconfig.json
+/Users/paulodagostin/Tipos/TDE02/bin/Debug/net9.0/TDE02.dll
+/Users/paulodagostin/Tipos/TDE02/bin/Debug/net9.0/TDE02.pdb
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.GeneratedMSBuildEditorConfig.editorconfig
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.AssemblyInfoInputs.cache
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.AssemblyInfo.cs
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.csproj.CoreCompileInputs.cache
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.dll
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/refint/TDE02.dll
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.pdb
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/TDE02.genruntimeconfig.cache
+/Users/paulodagostin/Tipos/TDE02/obj/Debug/net9.0/ref/TDE02.dll
